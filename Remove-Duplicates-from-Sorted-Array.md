@@ -47,6 +47,7 @@ nums is sorted in non-decreasing order.
 
 
 MY SOLUTION: 
+
 class Solution {
     public int removeDuplicates(int[] nums) {
            int i = 0, j = 0;
