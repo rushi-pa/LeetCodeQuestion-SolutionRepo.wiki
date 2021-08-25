@@ -38,7 +38,7 @@ nums contains distinct values sorted in ascending order.
 MY SOLUTION WHICH IS BEST SOLUTION IN THIS CASE *****
 
 
-class Solution {
+`class Solution {
     public int searchInsert(int[] nums, int target) {
         if(nums.length == 0){
             return 0;
@@ -55,4 +55,4 @@ class Solution {
           }
     return 0;
     }
-}
+}`
