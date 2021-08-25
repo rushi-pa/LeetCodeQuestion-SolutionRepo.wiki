@@ -1,3 +1,10 @@
+Runtime: 0 ms, faster than 100.00% of Java online submissions for Search Insert Position.
+Memory Usage: 38.3 MB, less than 92.80% of Java online submissions for Search Insert Position.
+
+
+
+
+
 ``Given a sorted array of distinct integers and a target value, return the index if the target is found. If not, return the index where it would be if it were inserted in order.
 
 You must write an algorithm with O(log n) runtime complexity.
